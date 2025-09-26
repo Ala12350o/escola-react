@@ -7,4 +7,5 @@ export default function Home() {
         <p className="mt-4 text-gray-700">Esta é a seção Home.</p>
     </section>
     );
+    
 }
