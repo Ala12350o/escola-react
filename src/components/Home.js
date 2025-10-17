@@ -6,6 +6,6 @@ export default function Home() {
         <h1 className="text-3x1 font-bold">Bem-vindo à Página Inicial</h1>
         <p className="mt-4 text-gray-700">Esta é a seção Home.</p>
     </section>
-    );
+    ); 
     
 }
